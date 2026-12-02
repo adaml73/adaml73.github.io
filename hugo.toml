@@ -46,6 +46,10 @@ buildDrafts = false
     name = "Search"
     url = "/search/"
     weight = 3
+  [[menu.main]]
+    name = "About Me"
+    url = "/aboutme/"
+    weight = 1
 
 [params.fuseOpts]
   isCaseSensitive = false
